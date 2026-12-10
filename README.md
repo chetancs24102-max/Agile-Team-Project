@@ -4,3 +4,4 @@ First Practical Assignment 2
 Practical-Agile Process
 Class-TYBSC
 Name-Chetan More
+CGPA-10.0
